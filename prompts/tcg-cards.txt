@@ -1,0 +1,25 @@
+create a script to create a table em mysql
+the first table is a table to save a pokemon tcg cards
+the second table is a table to save collections set
+
+connect to table FOREING KEY
+
+first table: tbl_cards
+- id
+- hp
+- name
+- type
+- stage
+- info
+- attack
+- damage
+- weak
+- ressis.
+- retreat
+- cardNumberInCollection
+
+the second table: tbl_collections
+- id
+- collectionSetName
+- release Date
+- totalCardsInCollection
